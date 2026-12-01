@@ -3,20 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- РЕДИРЕКТ НА /microservices/.
-     Здесь жила приватная копия лендинга с открытыми продажами по ценам
-     предзаписи. 12.10.2026 её перенесли без изменений на
-     /microservices-booking/, а этот адрес из старых переписок теперь ведёт
-     на основной лендинг. GitHub Pages не умеет серверные редиректы, поэтому
-     meta refresh + location.replace (не оставляет эту страницу в истории). -->
-<meta name="robots" content="noindex, nofollow">
-<meta name="yandex" content="none">
-<link rel="canonical" href="https://guide.olezhek28.courses/microservices/">
-<meta http-equiv="refresh" content="0; url=/microservices/">
-<script>location.replace('/microservices/' + location.hash);</script>
+<!-- ЗАГЛУШКА: старый адрес приватной копии МС (до 12.10.2026), раньше вёл на /microservices/ guide.
+     С 01.12.2026 лендинги живут на корне olezhek28.courses (переезд с Тильды
+     на платформу), копии на guide погашены. GitHub Pages не умеет серверные
+     редиректы, поэтому canonical на корень + meta refresh + location.replace
+     (строка запроса и якорь сохраняются, страница не остаётся в истории). -->
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://olezhek28.courses/microservices">
+<meta http-equiv="refresh" content="0; url=https://olezhek28.courses/microservices">
+<script>location.replace('https://olezhek28.courses/microservices' + location.search + location.hash);</script>
 <title>Микросервисы на GO</title>
 </head>
 <body>
-  <p>Страница переехала: <a href="/microservices/">guide.olezhek28.courses/microservices</a></p>
+  <p>Страница переехала: <a href="https://olezhek28.courses/microservices">olezhek28.courses/microservices</a></p>
 </body>
 </html>
